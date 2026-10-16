@@ -18,6 +18,11 @@ classes.dex
 *.png
 *.xml
 crash_dump.txt
+debug_artifacts/
+scratch/
+scratch_*/
+photoeditor_stubs_*/
+stubs_src/
 stubs_classes/
 stubs_dex/
 tmp_helper/

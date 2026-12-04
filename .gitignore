@@ -44,3 +44,6 @@ tmp_helper/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Local forum draft
+XDA_THREAD.bbcode

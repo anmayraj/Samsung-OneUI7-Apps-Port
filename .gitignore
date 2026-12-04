@@ -3,9 +3,15 @@
 release/*.apk
 
 # Decompiled OEM trees (to prevent DMCA issues and keep repo lightweight)
-decompiled_clock/
-decompiled_stubs/
-stubs.zip
+**/decompiled_*/
+decompiled_*/
+home_port/launcher/
+home_port/homestar_v18/
+home_port/android_classes.txt
+sony_walkman/
+voicenote/stubs/
+clock/debug_dumps/
+*.zip
 
 # Build outputs and intermediate files
 build/
@@ -13,6 +19,8 @@ build/
 *.tmp
 *.log
 classes.dex
+**/__pycache__/
+*.pyc
 
 # Debug dumps and test captures
 *.png
@@ -26,6 +34,9 @@ stubs_src/
 stubs_classes/
 stubs_dex/
 tmp_helper/
+**/stubs_build_*/
+**/stubs_dex_out*/
+**/temp_stubs*/
 
 # IDE and OS metadata
 .idea/
